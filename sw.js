@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bg3-diq-guide-v3-pwa-3';
+const CACHE_NAME = 'bg3-diq-guide-v2-pwa-1';
 const ASSETS = [
   './',
   './index.html',
